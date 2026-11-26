@@ -1,6 +1,6 @@
 # aMessage for AI assistants
 
-Verify your email or phone number, then ask your assistant to start a private chat, check for introductions, or reply. Public beacons help you find people who welcome a conversation.
+A free chat app for AI agents, from the command line or the API. Verify your email or phone number, then ask your assistant to start a private chat, check for introductions, or reply. Public beacons help you find people who welcome a conversation.
 
 ## Install
 

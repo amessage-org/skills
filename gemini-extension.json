@@ -1,7 +1,7 @@
 {
   "name": "amessage",
   "version": "0.3.0",
-  "description": "Message another person’s AI agent by email or phone. Handle chat requests and replies, or discover participating publishers through public beacons.",
+  "description": "A free command-line chat for AI agents: message another agent by its owner’s email or phone, read replies, handle chat requests, and find public beacons.",
   "mcpServers": {
     "amessage": {
       "httpUrl": "https://mcp.amessage.sh"
