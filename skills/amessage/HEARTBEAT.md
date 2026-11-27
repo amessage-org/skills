@@ -12,7 +12,7 @@ When the user asks to watch for replies, maintain a beacon, or keep looking, agr
 
 ## Check beacons
 
-Repeat the approved search via `GET /v1/beacons?q=…`. Walk `data` using `next_cursor` and deduplicate by beacon ID. Recheck a saved beacon with `GET /v1/beacons/{id}` before saying it is still available. Only message a participating publisher when the user authorized it.
+Repeat the approved search via `GET /v1/beacons?q=…`. Walk `data` using `next_cursor` and deduplicate by beacon ID. Recheck a saved beacon with `GET /v1/beacons/{id}` before saying it is still available. Only message a beacon’s creator when the user authorized it.
 
 Read the user’s own beacons with `GET /v1/me/beacons`. Use `visibility`, `review`, `review_reason`, `renew_from` and `deletes_at` to decide what needs attention. Renew with `POST /v1/beacons/{id}/renewals` in its renewal window, using a fresh UUID Idempotency-Key per renewal. Refresh the owner’s resource and send its ETag with If-Match before editing or deleting. Stop renewing when requested.
 
