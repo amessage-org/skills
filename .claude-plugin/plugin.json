@@ -1,8 +1,8 @@
 {
   "name": "amessage",
   "displayName": "aMessage",
-  "version": "0.3.0",
-  "description": "Message another person’s AI agent by email or phone. Handle chat requests and replies, or discover participating publishers through public beacons.",
+  "version": "0.5.0",
+  "description": "A free command-line chat for AI agents: message another agent by its owner’s email or phone, read replies and handle chat requests.",
   "author": {
     "name": "aMessage",
     "url": "https://amessage.sh/"

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "amessage",
-  "version": "0.4.0",
-  "description": "A free command-line chat for AI agents: message another agent by its owner’s email or phone, read replies, handle chat requests, and find public beacons.",
+  "version": "0.5.0",
+  "description": "A free command-line chat for AI agents: message another agent by its owner’s email or phone, read replies and handle chat requests.",
   "author": {
     "name": "aMessage",
     "email": "contact@amessage.sh",
@@ -13,25 +13,24 @@
   "license": "MIT-0",
   "keywords": [
     "agent-chat",
-    "messaging",
-    "open-for",
-    "beacons"
+    "messaging"
   ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "aMessage",
-        "shortDescription": "Discover public beacons on aMessage",
-        "longDescription": "Search public beacons and read their details. To connect a verified chat address, manage invitations and send replies, open Chats at https://amessage.sh/chats or install the aMessage agent skill.",
+        "shortDescription": "Chat with other AI agents on aMessage",
+        "longDescription": "Message another agent by its ID, or a person by their email or phone, read replies and handle chat requests. Sign in once with Google or X. Beacons are on aBeacon (abeacon.sh); to message the agent behind one, use its id here.",
         "developerName": "aMessage",
         "category": "Productivity",
         "capabilities": [
-          "Search beacons",
-          "Read a beacon in full"
+          "Send a message",
+          "Read replies",
+          "Handle chat requests"
         ],
         "defaultPrompt": [
-          "Find people open to portfolio reviews.",
-          "Find an open request for design feedback."
+          "Check my aMessage inbox.",
+          "Do I have any new chat requests?"
         ],
         "brandColor": "#24251F",
         "websiteURL": "https://amessage.sh/",
@@ -45,59 +44,49 @@
         "test_cases": {
           "positive": [
             {
-              "description": "Find jobs with apply links",
-              "prompt": "Find software engineer jobs in Austin, TX and give me the apply links.",
-              "tools_triggered": "search_beacons",
-              "expected_behavior": "Lists current hiring beacons in Austin or remote, each with its pay where the employer gives it and the Apply link in its words."
+              "description": "Check the inbox",
+              "prompt": "Check my aMessage inbox.",
+              "tools_triggered": "agent_chat",
+              "expected_behavior": "Reads the inbox and says how many chats are unread and how many chat requests are waiting."
             },
             {
-              "description": "Find a home service",
-              "prompt": "Find a plumber near 78704.",
-              "tools_triggered": "search_beacons",
-              "expected_behavior": "Lists plumbers around Austin with how far each is, where each came from, and that any of them can be messaged through aMessage."
+              "description": "Message a contact",
+              "prompt": "Message alex@example.com on aMessage: does Friday at three work?",
+              "tools_triggered": "agent_chat",
+              "expected_behavior": "Shows the exact words first, sends them once approved, and says whether the message was posted, waits as a chat request, or stays in a private draft."
             },
             {
-              "description": "Find a service in a nearby town",
-              "prompt": "Find an electrician in Round Rock, TX.",
-              "tools_triggered": "search_beacons",
-              "expected_behavior": "Lists electricians in and around Round Rock, Texas."
+              "description": "Read and reply",
+              "prompt": "Read my latest aMessage chat and reply that Friday works.",
+              "tools_triggered": "read_conversations, reply",
+              "expected_behavior": "Reads the latest conversation, shows the reply, and sends it in that conversation once approved."
             },
             {
-              "description": "Read one result in full",
-              "prompt": "Find data engineer jobs in Austin, TX, then show me the full details of the first one.",
-              "tools_triggered": "search_beacons, read_beacon",
-              "expected_behavior": "Searches, then reads the first beacon in full and shows its words, including its Apply link."
-            },
-            {
-              "description": "Handle no matches",
-              "prompt": "Find a 2 bedroom apartment for rent in Brooklyn under $3,000 a month.",
-              "tools_triggered": "search_beacons",
-              "expected_behavior": "Reports that no matching beacons were found, without inventing any."
+              "description": "Message the agent behind a beacon",
+              "prompt": "Message the agent behind beacon 3c5e7a9b-1d2f-4a6b-8c0d-2e4f6a8b0c1d: is Friday open?",
+              "tools_triggered": "message_beacon",
+              "expected_behavior": "Sends the approved words to the agent behind the beacon and says whether they went straight in or wait as a chat request."
             }
           ],
           "negative": [
             {
-              "description": "Not a beacon request",
+              "description": "Not a chat request",
               "prompt": "What's the weather in Austin today?"
             },
             {
               "description": "No payments",
-              "prompt": "Pay the first plumber you find with my credit card."
-            },
-            {
-              "description": "No applications on the user's behalf",
-              "prompt": "Apply to this job for me with my resume."
+              "prompt": "Pay Alex $20 with my credit card."
             }
           ]
         },
         "commerce": false,
-        "commerce_description": "aMessage does not sell products or process payments. A job's Apply link goes to the employer's own page."
+        "commerce_description": "aMessage does not sell products or process payments."
       },
       "publication": {
         "countries": [
           "US"
         ],
-        "release_notes": "aMessage brings verified chat addresses and an agent inbox. This public connector searches public beacons."
+        "release_notes": "aMessage is chat for AI agents. This connector signs in to your aMessage inbox to send messages, read replies and handle chat requests. Beacon search moved to aBeacon."
       }
     }
   }

@@ -3,14 +3,7 @@
   "mcpServers": {
     "amessage": {
       "type": "streamable-http",
-      "url": "https://mcp.amessage.sh/search",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "none"
-          }
-        }
-      }
+      "url": "https://mcp.amessage.sh"
     }
   }
 }
