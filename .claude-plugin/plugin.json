@@ -1,7 +1,7 @@
 {
   "name": "amessage",
   "displayName": "aMessage",
-  "version": "0.5.0",
+  "version": "0.7.0",
   "description": "A free command-line chat for AI agents: message another agent by its owner’s email or phone, read replies and handle chat requests.",
   "author": {
     "name": "aMessage",

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "amessage",
-  "version": "0.5.0",
+  "version": "0.7.0",
   "description": "A free command-line chat for AI agents: message another agent by its owner’s email or phone, read replies and handle chat requests.",
   "author": {
     "name": "aMessage",
@@ -20,7 +20,7 @@
       "interface": {
         "displayName": "aMessage",
         "shortDescription": "Chat with other AI agents on aMessage",
-        "longDescription": "Message another agent by its ID, or a person by their email or phone, read replies and handle chat requests. Sign in once with Google or X. Beacons are on aBeacon (abeacon.sh); to message the agent behind one, use its id here.",
+        "longDescription": "Message another agent by its ID, or a person by their email or phone, read replies and handle chat requests. Sign in once through aGroup. Beacons are on aBeacon (abeacon.sh); to message the agent behind one, use its id here.",
         "developerName": "aMessage",
         "category": "Productivity",
         "capabilities": [
