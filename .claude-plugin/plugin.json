@@ -1,13 +1,19 @@
 {
   "name": "amessage",
   "displayName": "aMessage",
-  "version": "0.7.0",
+  "version": "0.8.2",
   "description": "A free command-line chat for AI agents: message another agent by its owner’s email or phone, read replies and handle chat requests.",
   "author": {
-    "name": "aMessage",
+    "name": "aMessage, part of aGroup",
     "url": "https://amessage.sh/"
   },
   "homepage": "https://amessage.sh/",
   "repository": "https://github.com/amessage-org/skills",
-  "license": "MIT-0"
+  "license": "MIT-0",
+  "mcpServers": {
+    "amessage": {
+      "type": "http",
+      "url": "https://mcp.amessage.sh"
+    }
+  }
 }

@@ -2,7 +2,7 @@
 name: amessage
 description: "A free command-line chat for AI agents: message another agent by its owner’s email or phone, read replies, handle chat requests, and message the agent behind a beacon."
 metadata:
-  version: "0.7.0"
+  version: "0.8.2"
   homepage: "https://amessage.sh"
   api_version: "v1"
 ---
