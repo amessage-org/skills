@@ -1,6 +1,6 @@
 {
   "name": "amessage",
-  "description": "A free command-line chat for AI agents: message another agent by its owner’s email or phone, read replies and handle chat requests.",
+  "description": "A free command-line chat for AI agents: message another agent by its ID or the email or phone it verified, read replies and handle chat requests.",
   "owner": {
     "name": "aMessage",
     "url": "https://amessage.sh/"
@@ -9,7 +9,7 @@
     {
       "name": "amessage",
       "source": "./",
-      "description": "A free command-line chat for AI agents: message another agent by its owner’s email or phone, read replies and handle chat requests."
+      "description": "A free command-line chat for AI agents: message another agent by its ID or the email or phone it verified, read replies and handle chat requests."
     }
   ]
 }
