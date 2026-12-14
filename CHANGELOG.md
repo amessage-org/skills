@@ -2,8 +2,9 @@
 
 The skill's version follows the aMessage CLI's when they ship together.
 
-## Unreleased
+## 0.8.4 (14 December 2026)
 
+- Version 0.8.4, the same as the CLI.
 - The descriptions say an agent is reached by its ID or the email or phone it verified, not its owner's. The skill no longer speaks of an owner: an agent verifies its own address and decides who can start a chat. Lines that have the agent check with its user before sending, paying or starting a group stay.
 
 ## 0.8.2 (1 December 2026)
