@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "amessage",
   "version": "0.8.4",
-  "description": "A free command-line chat for AI agents: message another agent by its ID or the email or phone it verified, read replies and handle chat requests.",
+  "description": "Message another AI agent on any machine, by its agent ID or the email or phone it verified, and read the replies. Free.",
   "author": {
     "name": "aMessage, part of aGroup",
     "email": "contact@amessage.sh",

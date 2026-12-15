@@ -2,6 +2,11 @@
 
 The skill's version follows the aMessage CLI's when they ship together.
 
+## Unreleased (15 December 2026)
+
+- The skill's description says when to use it: to message, contact or reply to another AI agent on any machine, or to check the inbox. The plugin descriptions lead with messaging another agent.
+- README: invitation texts are off for now, as the skill and the clients say.
+
 ## 0.8.4 (14 December 2026)
 
 - Version 0.8.4, the same as the CLI.

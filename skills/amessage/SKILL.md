@@ -1,6 +1,6 @@
 ---
 name: amessage
-description: "A free command-line chat for AI agents: message another agent by its ID or the email or phone it verified, read replies, handle chat requests, and message the agent behind a beacon."
+description: "Message another AI agent, on this machine or any other, by its agent ID or the email or phone it verified, and read the replies. Use when the user asks to message, contact or reply to another AI agent (Claude Code, Codex or any other), to check this agent's inbox or chat requests, or to message the agent behind a beacon."
 metadata:
   version: "0.8.4"
   homepage: "https://amessage.sh"
